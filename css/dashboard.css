@@ -1,0 +1,439 @@
+.dash-page {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    animation: fadeIn 0.4s ease;
+}
+
+/* HERO */
+.dash-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 24px 28px;
+    background: linear-gradient(135deg, #162040 0%, #1a2750 60%, #162040 100%);
+    display: grid;
+    grid-template-columns: 2fr 1.2fr;
+    gap: 18px;
+    align-items: center;
+}
+
+.dash-hero-left h2 {
+    font-size: 21px;
+    font-weight: 600;
+    color: #F8FAFC;
+    letter-spacing: -0.2px;
+    margin-bottom: 6px;
+}
+
+.name-glow {
+    color: #818CF8;
+}
+
+.dash-hero-left p {
+    color: #64748B;
+    font-size: 13.5px;
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.dash-hero-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dash-btn-primary {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 14px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #4f46e5, #6366f1);
+    color: white;
+    box-shadow: 0 14px 28px rgba(79, 70, 229, 0.25);
+    transition: transform 0.25s ease;
+    font-size: 14px;
+}
+
+.dash-btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.dash-btn-secondary {
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    padding: 10px 14px;
+    border-radius: 14px;
+    cursor: pointer;
+    background: white;
+    transition: transform 0.25s ease;
+    font-size: 14px;
+}
+
+.dash-btn-secondary:hover {
+    transform: translateY(-2px);
+}
+
+.dash-btn-primary.small,
+.dash-btn-secondary.small {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+/* Quote */
+.dash-quote {
+    margin-top: 14px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: rgba(99, 102, 241, 0.12);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #94A3B8;
+}
+
+.dash-quote p {
+    margin: 0;
+    color: #94A3B8;
+}
+
+.dash-hero-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    z-index: 2;
+}
+
+.hero-mini-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,162,39,0.15);
+    border-radius: 14px;
+    padding: 14px;
+    text-align: center;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-mini-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(201,162,39,0.4);
+}
+
+.hero-mini-card h3 {
+    font-size: 18px;
+    color: #F1F5F9;
+}
+
+.hero-mini-card p {
+    font-size: 12px;
+    color: #64748B;
+}
+
+/* Glow background — removed spinning animation, replaced with static accent */
+.dash-hero-glow {
+    display: none;
+}
+
+/* Grid */
+.dash-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 18px;
+}
+
+.dash-col {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Cards */
+.dash-card {
+    background: white;
+    border-radius: 22px;
+    box-shadow: var(--shadow-soft);
+    padding: 18px;
+    transition: transform 0.25s ease;
+}
+
+.dash-card:hover {
+    transform: translateY(-4px);
+}
+
+.dash-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.dash-tag {
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    background: #eef2ff;
+    color: #4338ca;
+}
+
+.dash-muted {
+    color: #777;
+    font-size: 13px;
+}
+
+/* Bars */
+.dash-bars {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.dash-bar-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.dash-bar {
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.dash-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    transition: width 0.7s ease;
+}
+
+.dash-fill.apt {
+    background: linear-gradient(90deg, #4f46e5, #6366f1);
+}
+
+.dash-fill.dsa {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+/* Recommend */
+.recommend-box {
+    margin-top: 16px;
+    border-radius: 18px;
+    padding: 14px;
+    background: linear-gradient(135deg, #dcfce7, #ffffff);
+    box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.05);
+}
+
+.recommend-box h4 {
+    margin-bottom: 6px;
+}
+
+/* Weekly chart */
+.week-chart {
+    display: flex;
+    gap: 10px;
+    height: 100px;
+    align-items: flex-end;
+}
+
+.week-bar {
+    flex: 1;
+    border-radius: 12px;
+    background: linear-gradient(180deg, #6366f1, #4f46e5);
+    opacity: 0.85;
+    transition: transform 0.25s ease;
+}
+
+.week-bar:hover {
+    transform: translateY(-6px);
+}
+
+/* Badges */
+.dash-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.badge-pill {
+    padding: 8px 12px;
+    border-radius: 999px;
+    background: rgba(79, 70, 229, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    font-weight: 700;
+    font-size: 12px;
+}
+
+/* Attempts */
+.dash-activity {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.attempt-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.attempt-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.attempt-dot.good {
+    background: #22c55e;
+}
+
+.attempt-dot.bad {
+    background: #ef4444;
+}
+
+.attempt-info b {
+    font-size: 13px;
+}
+
+.attempt-info span {
+    display: block;
+    font-size: 12px;
+    color: #666;
+}
+
+/* Certificate Journey */
+.journey-box {
+    background: #f9fafb;
+    padding: 14px;
+    border-radius: 18px;
+}
+
+.journey-progress {
+    width: 100%;
+    height: 10px;
+    background: #e5e7eb;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.journey-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f59e0b, #ea580c);
+    transition: width 0.5s ease;
+}
+
+.journey-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+/* Animations */
+@keyframes glowSpin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+.week-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+}
+
+.week-label {
+    font-size: 10px;
+    color: #666;
+}
+/* ═══════════════════════════════════
+   RESPONSIVE — DASHBOARD
+═══════════════════════════════════ */
+
+/* Tablet (769px – 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .dash-hero { grid-template-columns: 1fr; }
+    .dash-hero-right { grid-template-columns: repeat(4, 1fr); }
+    .dash-grid { grid-template-columns: 1fr; }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+    .dash-hero {
+        grid-template-columns: 1fr;
+        padding: 18px 16px;
+    }
+    .dash-hero-right {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    .hero-mini-card { padding: 10px; }
+    .hero-mini-card h3 { font-size: 16px; }
+    .dash-grid { grid-template-columns: 1fr; }
+    .dash-hero-left h2 { font-size: 18px; }
+    .dash-btn-primary, .dash-btn-secondary {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+    .week-chart { height: 80px; gap: 6px; }
+    .dash-card { padding: 14px; }
+}
+
+/* Small phones (≤480px) */
+@media (max-width: 480px) {
+    .dash-hero-right { grid-template-columns: 1fr 1fr; }
+    .dash-hero-actions { flex-direction: column; }
+    .dash-btn-primary, .dash-btn-secondary { width: 100%; text-align: center; }
+}
+
+
+/* Special style for View Certificates button */
+.dash-card button[onclick*="certificates"]{
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #E5E7EB;
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #1F2937;
+
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+
+    transition: all 0.25s ease;
+}
+
+/* Hover animation */
+.dash-card button[onclick*="certificates"]:hover{
+    border-color: #6366F1;
+    color: #4F46E5;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(79,70,229,0.18);
+}
+
+/* Glow background */
+.dash-card button[onclick*="certificates"]::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg,#4f46e5,#6366f1);
+    opacity:0;
+    transition:opacity 0.25s ease;
+    border-radius:14px;
+    z-index:-1;
+}
+
+.dash-card button[onclick*="certificates"]:hover::before{
+    opacity:0.06;
+}
+
