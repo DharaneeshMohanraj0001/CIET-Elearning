@@ -392,26 +392,100 @@
         }
         @keyframes spin { to { transform: rotate(360deg); } }
 
-        /* ── Responsive ── */
+        /* ════════════════════════════════════════════
+           RESPONSIVE MEDIA QUERIES — ADDED ONLY
+           Everything above is untouched from original
+        ════════════════════════════════════════════ */
+
+        /* Tablet: 681px – 860px (keeps split layout, scales down) */
+        @media (min-width: 681px) and (max-width: 860px) {
+            .auth-wrapper { min-height: 500px; }
+            .welcome-logo { width: 110px; height: 110px; }
+            .welcome h2 { font-size: 26px; }
+            .welcome-login  { padding: 0 28px 40px 80px; }
+            .welcome-signup { padding: 0 80px 40px 28px; }
+            .login-panel  { padding: 0 32px; }
+            .signup-panel { padding: 0 28px; }
+            .panel h2 { font-size: 22px; }
+        }
+
+        /* Mobile: ≤680px (single column, full screen) */
         @media (max-width: 680px) {
+            body {
+                padding: 0;
+                align-items: flex-start;
+                justify-content: flex-start;
+                min-height: 100dvh;
+            }
             .auth-wrapper {
+                min-height: 100dvh;
                 height: auto;
-                min-height: 520px;
                 border: none;
+                border-radius: 0;
                 box-shadow: none;
+                overflow: visible;
+                display: flex;
+                flex-direction: column;
             }
-            .bg-shape, .bg-shape2, .welcome { display: none; }
+            .bg-shape, .bg-shape2, .welcome { display: none !important; }
             .panel {
-                width: 100%;
                 position: relative;
-                padding: 40px 28px;
+                width: 100%;
+                height: auto;
+                min-height: 100dvh;
+                padding: 100px 28px 48px;
+                justify-content: center;
             }
+            /* gold top bar */
+            .panel::before {
+                content: '';
+                position: fixed;
+                top: 0; left: 0; right: 0;
+                height: 3px;
+                background: linear-gradient(90deg, #c9a227, #f0d060, #c9a227);
+                z-index: 999;
+            }
+            /* CIET logo centered above form */
+            .panel::after {
+                content: '';
+                display: block;
+                width: 80px; height: 80px;
+                background: url('assets/new_logo.png') center / 80% no-repeat #fff;
+                border-radius: 50%;
+                border: 3px solid rgba(201,162,39,0.5);
+                box-shadow: 0 0 20px rgba(201,162,39,0.25);
+                position: absolute;
+                top: 14px;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            .panel h2 { text-align: center; font-size: 24px; }
+            .panel .subtitle { text-align: center; }
             .login-panel  { display: flex; }
             .signup-panel { display: none; }
             .auth-wrapper.toggled .login-panel  { display: none; }
             .auth-wrapper.toggled .signup-panel { display: flex; }
-            .panel .se { transform: none !important; opacity: 1 !important; filter: none !important; }
+            .panel .se {
+                transform: none !important;
+                opacity: 1 !important;
+                filter: none !important;
+                transition: none !important;
+            }
+            .auth-btn { height: 48px; font-size: 15px; margin-top: 24px; }
+            .field { height: 50px; margin-top: 20px; }
+            .field input, .field select { font-size: 15px; }
+            .switch-link { margin-top: 20px; font-size: 13px; }
         }
+
+        /* Very small phones: ≤380px */
+        @media (max-width: 380px) {
+            .panel { padding: 100px 20px 40px; }
+            .panel h2 { font-size: 21px; }
+            /* stack dept + year selects vertically */
+            .field-row { flex-direction: column; gap: 0; }
+            .field-row .field { margin-top: 18px; }
+        }
+
     </style>
 </head>
 <body>
